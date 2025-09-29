@@ -1,0 +1,138 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, #0d0d0d, #1a1a1a);
+  color: #ccc;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Verde tech */
+.text-green {
+  color: #00ff88bb !important;
+}
+
+.bg-green {
+  background-color: #00ff88bb !important;
+}
+
+.btn-green {
+  background-color: #00ff88bb !important;
+  color: #000 !important;
+  font-weight: 600;
+  border: none;
+  transition: box-shadow 0.3s ease-in-out, transform 0.2s;
+}
+
+.btn-green:hover {
+  box-shadow: 0 0 15px #00ff88bb;
+  transform: translateY(-2px);
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000 !important;
+}
+
+.navbar-nav .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #00ff88bb !important;
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(180deg, #0d0d0d, #1a1a1a);
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #00ff88bb;
+}
+
+/* Seções */
+.section {
+  min-height: 100vh;
+  padding: 100px 0;
+}
+
+/* Cards */
+.card {
+  border-radius: 15px;
+  background-color: #111 !important;
+  color: #e5e5e5;
+  border: 1px solid #222;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card h5 {
+  color: #00ff88bb;
+}
+
+.glow-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+}
+
+/* Badges */
+.badge {
+  margin: 2px;
+  font-size: 0.8rem;
+}
+
+/* Footer */
+footer {
+  background-color: #000;
+  color: #666;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+
+/* Seções centralizadas */
+.section {
+  min-height: 100vh;
+  padding: 100px 0;
+  display: flex;
+  justify-content: center;
+  /* Centraliza horizontal */
+  align-items: center;
+  /* Centraliza vertical */
+  text-align: center;
+}
+
+.section .container {
+  max-width: 1100px;
+  /* evita conteúdo colado nas bordas */
+}
+
+p {
+  color: #d9d9d9;
+  /* cinza mais claro que #ccc */
+  font-size: 1.05rem;
+  /* levemente maior que o padrão */
+  line-height: 1.7;
+  /* mais espaçamento entre linhas */
+}
+
+/* Para dar ainda mais contraste em seções muito escuras */
+.section p {
+  color: #e0e0e0;
+}
+
+/* Caso queira destacar textos secundários */
+.text-muted-custom {
+  color: #aaa !important;
+}

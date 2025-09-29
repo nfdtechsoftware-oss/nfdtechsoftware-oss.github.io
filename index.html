@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nfdtech | Soluções Digitais</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="icon" href="./img/logo.png" type="image/png">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-green" href="#">
+        <img src="./img/logo.png" alt="Nfdtech Logo" style="height: 35px;" class="me-2">
+        Nfdtech
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-green text-black px-3 ms-2" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero d-flex align-items-center text-center text-white" id="home">
+    <div class="container" data-aos="fade-up">
+      <h1 class="display-4 fw-bold">Soluções Digitais com a Nfdtech ⚡</h1>
+      <p class="lead mb-4">Back-end, APIs, <strong>Landing Pages</strong> e sistemas web sob medida para sua empresa.
+      </p>
+      <a href="#projetos" class="btn btn-outline-light btn-lg me-2">Ver Cases</a>
+      <a href="https://wa.me/5511976481655" target="_blank" class="btn btn-green btn-lg">Solicitar Orçamento</a>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="section">
+    <div class="container" data-aos="fade-right">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center">
+          <img src="./img/profile.png" alt="Equipe Nfdtech" class="img-fluid rounded" style="max-height: 300px;">
+        </div>
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3 text-green">Sobre a Nfdtech</h2>
+          <p>A Nfdtech é especialista em <strong>back-end, APIs e landing pages</strong>, oferecendo soluções digitais
+            completas.</p>
+          <p>Atuamos com <strong>Java, Spring Boot</strong>, bancos de dados e também no desenvolvimento de experiências
+            modernas no front-end.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="section text-center">
+    <div class="container" data-aos="fade-up">
+      <h2 class="fw-bold mb-5 text-green">Serviços</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-4 glow-hover">
+            <i class="fas fa-server fa-2x mb-3 text-green"></i>
+            <h5>APIs REST</h5>
+            <p>Desenvolvimento de APIs seguras, escaláveis e bem documentadas.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 glow-hover">
+            <i class="fas fa-laptop-code fa-2x mb-3 text-green"></i>
+            <h5>Landing Pages</h5>
+            <p>Páginas modernas e responsivas para alavancar seus negócios online.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 glow-hover">
+            <i class="fas fa-database fa-2x mb-3 text-green"></i>
+            <h5>Bancos de Dados</h5>
+            <p>Modelagem, manutenção e otimização para alta performance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projetos -->
+  <section id="projetos" class="section text-center">
+    <div class="container" data-aos="fade-up">
+      <h2 class="fw-bold mb-5 text-green">Cases Recentes</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card glow-hover">
+            <div class="card-body">
+              <h5 class="card-title">Card Game API</h5>
+              <img src="img/card_game_api.png" class="card-img-top" alt="Card Game API">
+              <p>API para jogo de cartas em <strong>Java & Spring Boot</strong>.</p>
+              <span class="badge bg-green text-black">Java</span>
+              <span class="badge bg-green text-black">Spring Boot</span>
+              <span class="badge bg-green text-black">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card glow-hover">
+            <div class="card-body">
+              <h5 class="card-title">Cadastro de Sabres</h5>
+              <img src="img/sabres_project_home.jpeg" class="card-img-top" alt="Cadastro de Sabres">
+              <p>Sistema para registro e gestão de sabres de luz com <strong>Angular + Java</strong>.</p>
+              <span class="badge bg-green text-black">Java</span>
+              <span class="badge bg-green text-black">Spring Boot</span>
+              <span class="badge bg-green text-black">Angular</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="section text-center text-white">
+    <div class="container" data-aos="zoom-in">
+      <h2 class="fw-bold mb-4 text-green">Vamos conversar?</h2>
+      <p class="mb-4">Entre em contato e leve sua empresa para o próximo nível 🚀</p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="mailto:nfdtechsoftware@gmail.com" class="btn btn-outline-light"><i class="fas fa-envelope"></i>
+          Email</a>
+        <a href="https://wa.me/5511976481655" target="_blank" class="btn btn-green text-black"><i
+            class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://www.linkedin.com/in/nataliafdangelo/" target="_blank" class="btn btn-outline-light"><i
+            class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/Nfdtech" target="_blank" class="btn btn-outline-light"><i class="fab fa-github"></i>
+          GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-3 bg-black text-secondary">
+    <p class="mb-0">© 2025 Nfdtech - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+
+</html>
