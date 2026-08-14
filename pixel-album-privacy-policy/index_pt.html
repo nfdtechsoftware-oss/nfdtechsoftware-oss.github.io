@@ -219,11 +219,11 @@
 
         <div class="content">
             <div class="update-date">
-                Última atualização: 04 de julho de 2026
+                Última atualização: 12 de agosto de 2026
             </div>
 
             <div class="highlight">
-                <strong>Em resumo:</strong> O aplicativo Pixel Album NÃO coleta ou armazena dados pessoais. Todo o seu progresso no jogo fica armazenado apenas no seu dispositivo. Nesta versão, o aplicativo não exibe anúncios e não utiliza nenhum serviço de terceiros.
+                <strong>Em resumo:</strong> O aplicativo Pixel Album NÃO coleta dados pessoais diretamente, e seu progresso no jogo fica armazenado apenas no seu dispositivo. O app exibe anúncios fornecidos pelo Google AdMob (banner e vídeo recompensado opcional), que pode coletar o identificador de publicidade do dispositivo e dados técnicos para exibir anúncios. Veja a seção 4 para detalhes.
             </div>
 
             <h2>1. Introdução</h2>
@@ -257,6 +257,20 @@
                 <strong>Importante:</strong> Estes dados ficam armazenados localmente no armazenamento SharedPreferences do seu dispositivo e <strong>nunca são enviados para servidores externos</strong>.
             </p>
 
+            <h3>2.3. Dados Coletados por Serviços de Terceiros (Publicidade)</h3>
+            <p>
+                Para exibir anúncios, o aplicativo utiliza o SDK do Google AdMob, que pode coletar automaticamente:
+            </p>
+            <ul>
+                <li>Identificador de publicidade do dispositivo (Advertising ID / GAID)</li>
+                <li>Informações técnicas do aparelho (modelo, sistema operacional, idioma, país)</li>
+                <li>Endereço IP aproximado (para localização geral, sem precisão)</li>
+                <li>Dados de interação com os anúncios (impressões, cliques)</li>
+            </ul>
+            <p>
+                Esses dados são coletados e processados diretamente pelo Google, não pela NFDTech. Veja a seção 4 para mais detalhes.
+            </p>
+
             <h2>3. Uso dos Dados</h2>
             <p>
                 Os dados armazenados localmente são utilizados exclusivamente para:
@@ -270,18 +284,31 @@
 
             <h2>4. Publicidade e Serviços de Terceiros</h2>
             <p>
-                O aplicativo Pixel Album <strong>não exibe anúncios e não utiliza nenhum serviço de terceiros</strong> (análise de dados, rastreamento ou SDKs de publicidade) nesta versão.
+                O aplicativo Pixel Album exibe anúncios fornecidos pelo <strong>Google AdMob</strong>, nos seguintes formatos:
+            </p>
+            <ul>
+                <li><strong>Banner:</strong> anúncio fixo exibido na tela inicial.</li>
+                <li><strong>Vídeo recompensado (opcional):</strong> você pode optar por assistir a um anúncio em vídeo para ganhar uma vida extra durante o jogo. Esse anúncio só é exibido quando você toca no botão correspondente — nunca automaticamente.</li>
+            </ul>
+            <p>
+                Para exibir esses anúncios, o Google AdMob pode coletar e processar dados como o identificador de publicidade do dispositivo (Advertising ID) e informações técnicas do aparelho, conforme descrito na <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a> e na <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Política de Anúncios do Google AdMob</a>.
             </p>
             <p>
-                Caso versões futuras do aplicativo venham a incluir anúncios (ex.: Google AdMob) ou compras dentro do app, esta política será atualizada previamente para descrever quais dados passam a ser tratados e por quais serviços, antes da publicação dessa atualização.
+                Você pode limitar a personalização de anúncios a qualquer momento nas configurações do seu dispositivo Android, em <strong>Configurações &gt; Google &gt; Anúncios &gt; Desativar personalização de anúncios</strong> (ou "Redefinir ID de publicidade").
+            </p>
+            <p>
+                A NFDTech não tem acesso direto aos dados coletados pelo Google para fins de publicidade — esse processamento é feito integralmente pelo Google, como parte do serviço do AdMob.
             </p>
 
             <h2>5. Compartilhamento de Dados</h2>
             <p>
-                <strong>Não compartilhamos dados pessoais com terceiros</strong>, pois não coletamos dados pessoais.
+                Não coletamos nem compartilhamos dados pessoais diretamente com terceiros.
             </p>
             <p>
-                Seu progresso no jogo permanece <strong>100% privado</strong> e acessível apenas por você no seu dispositivo.
+                Ao exibir anúncios, o Google AdMob (terceiro) pode coletar automaticamente dados técnicos do dispositivo para fins de publicidade, conforme descrito na seção 4. Esse compartilhamento é feito pelo próprio SDK do Google, integrado ao aplicativo.
+            </p>
+            <p>
+                Seu progresso no jogo (figurinhas coletadas, álbuns desbloqueados) permanece <strong>100% privado</strong> e nunca é compartilhado com o Google ou qualquer outro terceiro.
             </p>
 
             <h2>6. Permissões do Aplicativo</h2>
@@ -317,7 +344,13 @@
 
             <h2>9. Privacidade de Menores</h2>
             <p>
-                O aplicativo Pixel Album pode ser utilizado por pessoas de todas as idades. Como não coletamos nenhum dado pessoal, não há riscos relacionados à privacidade de menores.
+                O aplicativo Pixel Album pode ser utilizado por pessoas de todas as idades, mas não é direcionado especificamente a crianças menores de 13 anos.
+            </p>
+            <p>
+                Os anúncios exibidos pelo Google AdMob não são configurados como conteúdo direcionado a crianças ("child-directed treatment"), em conformidade com o COPPA (Children's Online Privacy Protection Act) e a LGPD.
+            </p>
+            <p>
+                Se você é responsável por uma criança que utiliza o aplicativo, recomendamos configurar os controles parentais do dispositivo Android para gerenciar a exibição de anúncios.
             </p>
 
             <h2>10. Alterações nesta Política</h2>
@@ -345,6 +378,7 @@
             <ul>
                 <li>Lei Geral de Proteção de Dados (LGPD) - Brasil</li>
                 <li>Políticas do Google Play Store</li>
+                <li>Políticas de Publicidade do Google AdMob</li>
                 <li>General Data Protection Regulation (GDPR) - União Europeia</li>
             </ul>
 

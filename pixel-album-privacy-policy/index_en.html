@@ -219,11 +219,11 @@
 
         <div class="content">
             <div class="update-date">
-                Last updated: July 4, 2026
+                Last updated: August 12, 2026
             </div>
 
             <div class="highlight">
-                <strong>Summary:</strong> The Pixel Album app does NOT collect or store personal data. All your game progress is stored only on your device. In this version, the app does not display ads and does not use any third-party service.
+                <strong>Summary:</strong> The Pixel Album app does NOT collect personal data directly, and your game progress is stored only on your device. The app displays ads provided by Google AdMob (a banner and an optional rewarded video), which may collect the device's advertising identifier and technical data to display ads. See section 4 for details.
             </div>
 
             <h2>1. Introduction</h2>
@@ -257,6 +257,20 @@
                 <strong>Important:</strong> This data is stored locally in your device's SharedPreferences storage and <strong>is never sent to external servers</strong>.
             </p>
 
+            <h3>2.3. Data Collected by Third-Party Services (Advertising)</h3>
+            <p>
+                To display ads, the app uses the Google AdMob SDK, which may automatically collect:
+            </p>
+            <ul>
+                <li>Device advertising identifier (Advertising ID / GAID)</li>
+                <li>Technical device information (model, operating system, language, country)</li>
+                <li>Approximate IP address (for general location, not precise)</li>
+                <li>Ad interaction data (impressions, clicks)</li>
+            </ul>
+            <p>
+                This data is collected and processed directly by Google, not by NFDTech. See section 4 for more details.
+            </p>
+
             <h2>3. Data Usage</h2>
             <p>
                 Locally stored data is used exclusively to:
@@ -270,18 +284,31 @@
 
             <h2>4. Advertising and Third-Party Services</h2>
             <p>
-                The Pixel Album app <strong>does not display ads and does not use any third-party service</strong> (analytics, tracking, or advertising SDKs) in this version.
+                The Pixel Album app displays ads provided by <strong>Google AdMob</strong>, in the following formats:
+            </p>
+            <ul>
+                <li><strong>Banner:</strong> a fixed ad shown on the home screen.</li>
+                <li><strong>Rewarded video (optional):</strong> you may choose to watch a video ad to earn an extra life during gameplay. This ad is only shown when you tap the corresponding button — never automatically.</li>
+            </ul>
+            <p>
+                To display these ads, Google AdMob may collect and process data such as the device's advertising identifier (Advertising ID) and technical device information, as described in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and the <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Advertising Policy</a>.
             </p>
             <p>
-                Should future versions of the app include advertising (e.g., Google AdMob) or in-app purchases, this policy will be updated in advance to describe what data will then be processed and by which services, prior to the release of that update.
+                You can limit ad personalization at any time in your Android device settings, under <strong>Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalization</strong> (or "Reset advertising ID").
+            </p>
+            <p>
+                NFDTech does not have direct access to the data collected by Google for advertising purposes — this processing is handled entirely by Google as part of the AdMob service.
             </p>
 
             <h2>5. Data Sharing</h2>
             <p>
-                <strong>We do not share personal data with third parties</strong> because we do not collect personal data.
+                We do not collect or directly share personal data with third parties.
             </p>
             <p>
-                Your game progress remains <strong>100% private</strong> and accessible only by you on your device.
+                When displaying ads, Google AdMob (a third party) may automatically collect technical device data for advertising purposes, as described in section 4. This sharing is handled by Google's own SDK, integrated into the app.
+            </p>
+            <p>
+                Your game progress (collected stickers, unlocked albums) remains <strong>100% private</strong> and is never shared with Google or any other third party.
             </p>
 
             <h2>6. App Permissions</h2>
@@ -317,7 +344,13 @@
 
             <h2>9. Children's Privacy</h2>
             <p>
-                The Pixel Album app can be used by people of all ages. Since we do not collect any personal data, there are no privacy risks related to minors.
+                The Pixel Album app can be used by people of all ages, but it is not specifically directed at children under 13.
+            </p>
+            <p>
+                Ads displayed by Google AdMob are not configured as child-directed content, in compliance with COPPA (Children's Online Privacy Protection Act) and LGPD.
+            </p>
+            <p>
+                If you are a parent or guardian of a child using the app, we recommend configuring your Android device's parental controls to manage ad display.
             </p>
 
             <h2>10. Changes to this Policy</h2>
@@ -346,6 +379,7 @@
                 <li>General Data Protection Regulation (GDPR) - European Union</li>
                 <li>Lei Geral de Proteção de Dados (LGPD) - Brazil</li>
                 <li>Google Play Store Policies</li>
+                <li>Google AdMob Advertising Policies</li>
             </ul>
 
             <div class="contact-box">
